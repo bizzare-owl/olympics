@@ -1,13 +1,11 @@
-package codeforces.rounds.r1138.C;
+package codeforces.problems.P2285A;
 
 import java.io.*;
-import java.util.Arrays;
 import java.util.StringTokenizer;
 
 public class Main {
 
-    public record Pair<F, S>(F first, S second) {
-    }
+    public record Pair<F, S>(F first, S second) {}
 
     public static final class FastReader {
         private final BufferedReader inputStream;
@@ -53,13 +51,17 @@ public class Main {
 
     public static void solution() throws IOException {
         int n = fr.nextInt();
-        String s = fr.next();
 
-        if (n % 2 == 0) {
-            System.out.println("NO");
+        if (n < 4) {
+            System.out.println(-1);
+            return;
         }
 
-        
+        System.out.print("4 2 3 1 ");
+        for (int i = 5; i <= n; i++) {
+            System.out.print(i + " ");
+        }
+        System.out.println();
     }
 
     public static void main(String[] args) throws IOException {
